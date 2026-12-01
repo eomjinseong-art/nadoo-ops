@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-02T14:03+09:00",
+ "checked_at": "2026-12-02T02:19+09:00",
  "sites": [
   {
    "url": "https://surfwikikorea.vercel.app",
@@ -108,23 +108,23 @@
    "final_url": "https://cat-condition-log.vercel.app/",
    "title": "일기쓰는 고양이",
    "description": "일기쓰는 고양이(Diary Cat) — 10초 습관으로 남기는 고양이 하루 기록과 병원 제출용 요약",
-   "og:title": null,
-   "og:image": null,
-   "canonical": null,
+   "og:title": "일기쓰는 고양이",
+   "og:image": "https://cat-condition-log.vercel.app/opengraph-image?1cf5eb38485cbeda",
+   "canonical": "https://cat-condition-log.vercel.app",
    "lang": "ko",
    "checks": {
     "title": true,
     "description": true,
-    "og:title": false,
-    "og:image": false,
-    "canonical": false,
+    "og:title": true,
+    "og:image": true,
+    "canonical": true,
     "lang": true,
     "robots_allow": true,
-    "sitemap": false,
-    "jsonld": false,
+    "sitemap": true,
+    "jsonld": true,
     "not_noindex": true
    },
-   "score": 5
+   "score": 10
   },
   {
    "url": "https://tinalinkeom.vercel.app",
@@ -133,23 +133,23 @@
    "final_url": "https://tinalinkeom.vercel.app/",
    "title": "Links",
    "description": "운영 중인 서비스 · 콘텐츠 · 채널 링크",
-   "og:title": null,
-   "og:image": null,
-   "canonical": null,
+   "og:title": "Tina 링크 — 운영 중인 서비스 · 콘텐츠 · 채널 링크",
+   "og:image": "https://tinalinkeom.vercel.app/og.png",
+   "canonical": "https://tinalinkeom.vercel.app/",
    "lang": "ko",
    "checks": {
     "title": true,
     "description": true,
-    "og:title": false,
-    "og:image": false,
-    "canonical": false,
+    "og:title": true,
+    "og:image": true,
+    "canonical": true,
     "lang": true,
     "robots_allow": true,
-    "sitemap": false,
-    "jsonld": false,
+    "sitemap": true,
+    "jsonld": true,
     "not_noindex": true
    },
-   "score": 5
+   "score": 10
   },
   {
    "url": "https://couple-score.vercel.app",
@@ -234,14 +234,14 @@
    "title": "007 본드카와 제임스 본드 영화 · 본드 필름 아카이브",
    "description": "1962년 《닥터 노》부터 2021년 《노 타임 투 다이》까지. 007 본드카, 제임스 본드 애스턴 마틴, 여섯 명의 본드와 공식 25편을 모은 팬 아카이브입니다.",
    "og:title": "007 본드카와 제임스 본드 영화 · 본드 필름 아카이브",
-   "og:image": null,
+   "og:image": "https://bond-archive-two.vercel.app/opengraph-image",
    "canonical": "https://bond-archive-two.vercel.app",
    "lang": "ko",
    "checks": {
     "title": true,
     "description": true,
     "og:title": true,
-    "og:image": false,
+    "og:image": true,
     "canonical": true,
     "lang": true,
     "robots_allow": true,
@@ -249,7 +249,7 @@
     "jsonld": true,
     "not_noindex": true
    },
-   "score": 9
+   "score": 10
   },
   {
    "url": "https://mi-archive.vercel.app",
@@ -428,8 +428,28 @@
   },
   {
    "url": "https://www.avoir24.com",
-   "status": 403,
-   "up": false
+   "status": 200,
+   "up": true,
+   "final_url": "https://www.avoir24.com/",
+   "title": "아브아르 AVOIR | 감성 여성 오피스·데일리룩",
+   "description": "여성 오피스룩·데일리룩. 아우터·원피스·상의·하의·가방·슈즈. 5만원 이상 무료배송.",
+   "og:title": "아브아르 AVOIR | 감성 여성 오피스·데일리룩",
+   "og:image": "https://cdn.imweb.me/upload/S2024052345cfd6b49b85f/c8be66c9553d0.png",
+   "canonical": "https://www.avoir24.com/",
+   "lang": "ko",
+   "checks": {
+    "title": true,
+    "description": true,
+    "og:title": true,
+    "og:image": true,
+    "canonical": true,
+    "lang": true,
+    "robots_allow": true,
+    "sitemap": true,
+    "jsonld": true,
+    "not_noindex": true
+   },
+   "score": 10
   },
   {
    "url": "https://usa-motors.vercel.app",
@@ -439,14 +459,14 @@
    "title": "미국차 컬렉션 아카이브",
    "description": "클래식부터 현재까지, 미국 자동차 브랜드와 모델 네임플레이트를 한자리에 모은 한국어 카탈로그 아카이브.",
    "og:title": "미국차 컬렉션 아카이브",
-   "og:image": null,
+   "og:image": "https://usa-motors.vercel.app/opengraph-image",
    "canonical": "https://usa-motors.vercel.app",
    "lang": "ko",
    "checks": {
     "title": true,
     "description": true,
     "og:title": true,
-    "og:image": false,
+    "og:image": true,
     "canonical": true,
     "lang": true,
     "robots_allow": true,
@@ -454,7 +474,7 @@
     "jsonld": true,
     "not_noindex": true
    },
-   "score": 9
+   "score": 10
   },
   {
    "url": "https://car-parts-cpang.vercel.app",
@@ -490,21 +510,21 @@
    "description": "틱톡을 쓰지 않아도 읽을 수 있는 AI 캐러셀 아카이브. 슬라이드와 전문, 그리고 데스크테리어 추천.",
    "og:title": "나두Ai 캐러셀",
    "og:image": "https://nadoo-carousel.vercel.app/og.png",
-   "canonical": null,
+   "canonical": "https://nadoo-carousel.vercel.app",
    "lang": "ko",
    "checks": {
     "title": true,
     "description": true,
     "og:title": true,
     "og:image": true,
-    "canonical": false,
+    "canonical": true,
     "lang": true,
     "robots_allow": true,
     "sitemap": true,
     "jsonld": true,
     "not_noindex": true
    },
-   "score": 9
+   "score": 10
   },
   {
    "url": "https://the-chosen-korean.vercel.app",
@@ -539,22 +559,22 @@
    "title": "나두게임즈 Nadoo Games - 오늘도 방구 한 번 뀌고 가지? 💨",
    "description": "Nadoo Games 나두게임즈 - Silly one-tap mini games for kids! Toot Fart Rocket, times tables and more. Free, no sign-up. 초등학생을 위한 병맛 미니게임 모음!",
    "og:title": "Nadoo Games 나두게임즈 - Silly Mini Games for Kids 💨 병맛 미니게임 천국",
-   "og:image": null,
-   "canonical": null,
+   "og:image": "https://robingames.vercel.app/og.png",
+   "canonical": "https://robingames.vercel.app/",
    "lang": "ko",
    "checks": {
     "title": true,
     "description": true,
     "og:title": true,
-    "og:image": false,
-    "canonical": false,
+    "og:image": true,
+    "canonical": true,
     "lang": true,
     "robots_allow": true,
-    "sitemap": false,
-    "jsonld": false,
+    "sitemap": true,
+    "jsonld": true,
     "not_noindex": true
    },
-   "score": 6
+   "score": 10
   },
   {
    "url": "https://nadoo-myth.vercel.app",
@@ -1155,6 +1175,31 @@
     "not_noindex": true
    },
    "score": 4
+  },
+  {
+   "url": "https://nadoo-motorcycle.vercel.app",
+   "status": 200,
+   "up": true,
+   "final_url": "https://nadoo-motorcycle.vercel.app/",
+   "title": "나두모터사이클 · 브랜드별 오토바이, 쉬운 제원과 사진",
+   "description": "브랜드별 오토바이, 쉬운 제원과 사진. 크루저·스포츠·네이키드·어드벤처·클래식·투어링을 나눠 적고, 영화에 나온 바이크는 그 장면과 모델로 연결합니다.",
+   "og:title": "나두모터사이클 · 브랜드별 오토바이, 쉬운 제원과 사진",
+   "og:image": "https://nadoo-motorcycle.vercel.app/og.png",
+   "canonical": "https://nadoo-motorcycle.vercel.app",
+   "lang": "ko",
+   "checks": {
+    "title": true,
+    "description": true,
+    "og:title": true,
+    "og:image": true,
+    "canonical": true,
+    "lang": true,
+    "robots_allow": true,
+    "sitemap": true,
+    "jsonld": true,
+    "not_noindex": true
+   },
+   "score": 10
   }
  ]
 }
