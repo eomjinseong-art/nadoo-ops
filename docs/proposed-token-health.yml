@@ -1,0 +1,35 @@
+name: token-health
+on:
+  schedule:
+    - cron: "0 4 * * 1"   # 13:00 KST Monday, after weekly Threads refreshes
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Threads and YouTube tokens
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          THREADS_AVOIR: ${{ secrets.THREADS_AVOIR }}
+          THREADS_SISTERS: ${{ secrets.THREADS_SISTERS }}
+          THREADS_COUPLE: ${{ secrets.THREADS_COUPLE }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_COUPLE: ${{ secrets.YT_COUPLE }}
+          YT_SISTERS: ${{ secrets.YT_SISTERS }}
+          YT_MANNA: ${{ secrets.YT_MANNA }}
+          YT_AITOOLS: ${{ secrets.YT_AITOOLS }}
+          YT_AVOIR: ${{ secrets.YT_AVOIR }}
+          YT_HEYSWEET: ${{ secrets.YT_HEYSWEET }}
+          YT_NADOO: ${{ secrets.YT_NADOO }}
+          YT_NADOOLANGS: ${{ secrets.YT_NADOOLANGS }}
+          YT_JAPAN: ${{ secrets.YT_JAPAN }}
+          YT_WAITMYBABE: ${{ secrets.YT_WAITMYBABE }}
+          YT_NADOOGAME: ${{ secrets.YT_NADOOGAME }}
+          YT_SSEOL: ${{ secrets.YT_SSEOL }}
+        run: python3 scripts/token_health.py
