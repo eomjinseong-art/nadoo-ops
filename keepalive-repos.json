@@ -1,0 +1,15 @@
+{
+  "note": "Public repos with scheduled Actions. This repo pings them when GH_KEEPALIVE_PAT (Contents: write, Actions: write) is set. Private repos are not disabled after 60 days.",
+  "repos": [
+    "eomjinseong-art/AVOIR-threads",
+    "eomjinseong-art/Threadssispipeline",
+    "eomjinseong-art/nadoo-ops",
+    "eomjinseong-art/A-CoupleScorePipeline",
+    "eomjinseong-art/C-ai-tools-collector",
+    "eomjinseong-art/nadoo-carousel",
+    "eomjinseong-art/B-cat-Cpang",
+    "eomjinseong-art/A-CoupleScore-Cpang",
+    "eomjinseong-art/Car-Parts-Cpang",
+    "eomjinseong-art/surfwikikoreacpang"
+  ]
+}
