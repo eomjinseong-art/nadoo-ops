@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T02:19+09:00",
+ "checked_at": "2027-01-01T17:07+09:00",
  "sites": [
   {
    "url": "https://surfwikikorea.vercel.app",
@@ -531,9 +531,9 @@
    "status": 200,
    "up": true,
    "final_url": "https://the-chosen-korean.vercel.app/",
-   "title": "더 초즌(The Chosen) 한국어 가이드 — 시즌 1~5 전 40화 줄거리·등장인물·성경 구절",
-   "description": "성경을 몰라도 따라갈 수 있는 드라마 더 초즌(The Chosen) 시즌 1~5 전 40화 한국어 가이드. 화별 줄거리, 등장인물, 성경 기반과 드라마 창작 구분, 성경 구절(영어 KJV + 한글)을 정리했습니다.",
-   "og:title": "더 초즌(The Chosen) 한국어 가이드 — 시즌 1~5 전 40화 줄거리·등장인물·성경 구절",
+   "title": "더 초즌(The Chosen) 한국어 가이드 — 시즌 1~6 전 46화 줄거리·등장인물·성경 구절",
+   "description": "성경을 몰라도 따라갈 수 있는 드라마 더 초즌(The Chosen) 시즌 1~6 전 46화 한국어 가이드. 화별 줄거리, 등장인물, 성경 기반과 드라마 창작 구분, 성경 구절(영어 KJV + 한글)을 정리했습니다.",
+   "og:title": "더 초즌(The Chosen) 한국어 가이드 — 시즌 1~6 전 46화 줄거리·등장인물·성경 구절",
    "og:image": "https://the-chosen-korean.vercel.app/og.png",
    "canonical": "https://the-chosen-korean.vercel.app",
    "lang": "ko",
